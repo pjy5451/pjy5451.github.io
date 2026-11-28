@@ -5,7 +5,7 @@ sections:
   entries:
   - year: '2026'
     hide_year: true
-    status: submitted
+    status: under-review
     display_priority: 1
     selected: true
     tags:
@@ -21,8 +21,8 @@ sections:
       en: <strong>Junyoung Park</strong>, Junsik Shin, Jongbin Won
       ko: <strong>Junyoung Park</strong>, Junsik Shin, Jongbin Won
     venue:
-      en: Measurement (submitted)
-      ko: Measurement (submitted)
+      en: Measurement (under review)
+      ko: Measurement (under review)
     publisher: Elsevier
     actions:
       en:
