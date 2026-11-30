@@ -232,7 +232,7 @@ body_class: "page-cv"
 <div class="entry entry--experience">
   <div class="entry__date">2019 - 2024</div>
   <div class="entry__body">
-    <p><strong>Graduate Researcher, Smart Infrastructure Technology Laboratory</strong>, Chung-Ang University</p>
+    <p><strong>Research Assistant, Smart Infrastructure Technology Laboratory</strong>, Chung-Ang University</p>
     <div class="cv-project">
       <p class="cv-project__title"><strong>Long-term monitoring of in-service bridges</strong> <span class="cv-project__sponsor">(Seoul Metropolitan Government; M.S. thesis)</span><span class="cv-project__period">2020 – 2024</span></p>
       <ul class="compact-list">
