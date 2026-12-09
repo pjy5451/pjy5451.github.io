@@ -2002,6 +2002,9 @@ span.pub__title {
   object-fit: contain;
 }
 .publication-card__media--contained {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   height: 140px;
   padding: 10px;
 }

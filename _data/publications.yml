@@ -37,11 +37,13 @@ sections:
     pdf: /assets/files/publications/2026-ssrn-portable-multimetric-bridge-load-testing.pdf
   - year: '2026'
     hide_year: true
-    status: under-review
+    status: accepted
     tags:
     - Weigh-in-Motion
     - Calibration
     - Load Cell
+    thumbnail: /images/publications/2026-wim-continuous-calibration-class-correction.png
+    thumbnail_alt: Conventional single correction for all classes versus the proposed per-class correction from repeated passes of the same vehicles
     title:
       en: Continuous Calibration of a Load-Cell High-Speed Weigh-in-Motion System Using Repeated Vehicle Passes
       ko: Continuous Calibration of a Load-Cell High-Speed Weigh-in-Motion System Using Repeated Vehicle Passes
@@ -49,11 +51,12 @@ sections:
       en: <strong>Junyoung Park</strong>, Younbeom Jho, Jongwoo Kim
       ko: <strong>박준영</strong>, 조윤범, 김종우
     venue:
-      en: The Journal of the Korea Institute of Intelligent Transport Systems (under review)
-      ko: 한국ITS학회논문지 (심사 중)
+      en: The Journal of the Korea Institute of Intelligent Transport Systems, 25(6), December 2026
+      ko: 한국ITS학회논문지, 제25권 제6호, 2026년 12월
     publisher: KITS
   - year: '2026'
-    status: under-review
+    hide_year: true
+    status: accepted
     tags:
     - Weigh-in-Motion
     thumbnail: /images/publications/2026-freight-vehicle-overweight-ratio-by-hour.png
@@ -65,8 +68,8 @@ sections:
       en: Yejin Kim, Hansol Jung, <strong>Junyoung Park</strong>, Yeeun Lee, Youngwoo Jung, Jongwoo Kim, Ilsoo Yoon
       ko: 김예진, 정한솔, <strong>박준영</strong>, 이예은, 정영우, 김종우, 윤일수
     venue:
-      en: The Journal of the Korea Institute of Intelligent Transport Systems (under review)
-      ko: 한국ITS학회논문지 (심사 중)
+      en: The Journal of the Korea Institute of Intelligent Transport Systems, 25(6), December 2026
+      ko: 한국ITS학회논문지, 제25권 제6호, 2026년 12월
     publisher: KITS
   - year: '2026'
     tags:
@@ -440,7 +443,7 @@ sections:
     tags:
     - Structural Health Monitoring
     - Wireless Sensing
-    thumbnail: /images/publications/2021-ksce-iot-bridge-field-applications-v2.png
+    thumbnail: /images/publications/2021-ksce-iot-bridge-field-applications-v3.png
     thumbnail_alt: Map of JANET bridge-monitoring field applications with installation photographs across South Korea
     thumbnail_fit: contained
     title:
