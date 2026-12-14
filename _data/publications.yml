@@ -112,37 +112,6 @@ sections:
     tags:
     - Weigh-in-Motion
     - Machine Learning
-    thumbnail: /images/publications/2026-yolo-wim-threshold-errors.png
-    thumbnail_alt: False and missing axle-load detections caused by low and high thresholds in weigh-in-motion signals
-    title:
-      en: YOLO-Based Automatic Load Segment Detection for High-Speed Weigh-in-Motion Systems
-      ko: YOLO 기반 고속축중기 하중 구간 자동 검출 기법
-    authors:
-      en: <strong>Junyoung Park</strong>, Jongwoo Kim, Younbeom Jho, Youngwoo Jung
-      ko: <strong>박준영</strong>, 김종우, 조윤범, 정영우
-    venue:
-      en: Journal of the Korean Society of Civil Engineers, 46(1), 95-104
-      ko: 대한토목학회논문집, 46(1), 95-104
-    publisher: KSCE
-    actions:
-      en:
-      - label: Source Document
-        href: https://kscejournal.or.kr/jksce/XmlViewer/f450650
-      - label: Project
-        href: /projects/weight-in-motion/
-      ko:
-      - label: Source Document
-        href: https://kscejournal.or.kr/jksce/XmlViewer/f450650
-      - label: Project
-        href: /projects/weight-in-motion/
-    href:
-      en: https://kscejournal.or.kr/jksce/XmlViewer/f450650
-      ko: https://kscejournal.or.kr/jksce/XmlViewer/f450650
-    pdf: /assets/files/publications/2026-ksce-yolo-wim-load-segment-detection.pdf
-  - year: '2026'
-    tags:
-    - Weigh-in-Motion
-    - Machine Learning
     thumbnail: /images/publications/2026-hybrid-llm-cloud-local-performance.png
     thumbnail_alt: Accuracy and mean response time comparison of cloud and local language models for WIM operational-data question answering
     thumbnail_fit: compact
@@ -171,6 +140,37 @@ sections:
       en: https://doi.org/10.12652/Ksce.2026.46.6.0669
       ko: https://doi.org/10.12652/Ksce.2026.46.6.0669
     pdf: /assets/files/publications/2026-ksce-hybrid-llm-wim-question-answering.pdf
+  - year: '2026'
+    tags:
+    - Weigh-in-Motion
+    - Machine Learning
+    thumbnail: /images/publications/2026-yolo-wim-threshold-errors.png
+    thumbnail_alt: False and missing axle-load detections caused by low and high thresholds in weigh-in-motion signals
+    title:
+      en: YOLO-Based Automatic Load Segment Detection for High-Speed Weigh-in-Motion Systems
+      ko: YOLO 기반 고속축중기 하중 구간 자동 검출 기법
+    authors:
+      en: <strong>Junyoung Park</strong>, Jongwoo Kim, Younbeom Jho, Youngwoo Jung
+      ko: <strong>박준영</strong>, 김종우, 조윤범, 정영우
+    venue:
+      en: Journal of the Korean Society of Civil Engineers, 46(1), 95-104
+      ko: 대한토목학회논문집, 46(1), 95-104
+    publisher: KSCE
+    actions:
+      en:
+      - label: Source Document
+        href: https://kscejournal.or.kr/jksce/XmlViewer/f450650
+      - label: Project
+        href: /projects/weight-in-motion/
+      ko:
+      - label: Source Document
+        href: https://kscejournal.or.kr/jksce/XmlViewer/f450650
+      - label: Project
+        href: /projects/weight-in-motion/
+    href:
+      en: https://kscejournal.or.kr/jksce/XmlViewer/f450650
+      ko: https://kscejournal.or.kr/jksce/XmlViewer/f450650
+    pdf: /assets/files/publications/2026-ksce-yolo-wim-load-segment-detection.pdf
   - year: '2024'
     tags:
     - Structural Health Monitoring
