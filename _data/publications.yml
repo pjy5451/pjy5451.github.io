@@ -42,11 +42,11 @@ sections:
     - Weigh-in-Motion
     - Calibration
     - Load Cell
-    thumbnail: /images/publications/2026-wim-continuous-calibration-class-correction.png
+    thumbnail: /images/publications/2026-wim-continuous-calibration-class-correction-v2.png
     thumbnail_alt: Conventional single correction for all classes versus the proposed per-class correction from repeated passes of the same vehicles
     title:
       en: Continuous Calibration of a Load-Cell High-Speed Weigh-in-Motion System Using Repeated Vehicle Passes
-      ko: Continuous Calibration of a Load-Cell High-Speed Weigh-in-Motion System Using Repeated Vehicle Passes
+      ko: 반복 통과 차량을 이용한 로드셀식 고속축중기의 상시 보정
     authors:
       en: <strong>Junyoung Park</strong>, Younbeom Jho, Jongwoo Kim
       ko: <strong>박준영</strong>, 조윤범, 김종우
@@ -54,6 +54,7 @@ sections:
       en: The Journal of the Korea Institute of Intelligent Transport Systems, 25(6), December 2026
       ko: 한국ITS학회논문지, 제25권 제6호, 2026년 12월
     publisher: KITS
+    pdf: /assets/files/publications/2026-kits-wim-continuous-calibration-repeated-passes.pdf
   - year: '2026'
     hide_year: true
     status: accepted
